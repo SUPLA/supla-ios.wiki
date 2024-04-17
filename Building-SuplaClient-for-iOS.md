@@ -1,7 +1,7 @@
 Steps to build the LibSuplaClient.xcframework for iOS development:
 
 1. Checkout the [supla core](https://github.com/SUPLA/supla-core) repository
-2. Go to `supla-core/supla-client/Tools/openssl` and build openssl (v 3.8.0)
+2. Go to `supla-core/supla-client/Tools/openssl` and build openssl (v 3.0.8)
 
     `./build_openssl.sh -t8 -s 17.4`
 3. Go up to `supla-core/supla-client/Tools` and build supla client
