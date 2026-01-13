@@ -6,9 +6,9 @@ Steps to build the LibSuplaClient.xcframework for iOS development:
     `./build_openssl.sh -t8 -s 26.1`
 3. Go up to `supla-core/supla-client/Tools` and build supla client
 
-    `./build_ios.sh -t 8 -o /tmp/openssl-3.0.16-iPhoneOS-arm64/include -s 26.1`
+    `./build_ios.sh -t 8 -o /tmp/openssl-3.6.0-iPhoneOS-arm64/include -s 26.1`
 
-    _The path `/tmp/openssl-3.0.16-iPhoneOS-arm64/include` is created by the build_openssl.sh script by default_
+    _The path `/tmp/openssl-3.6.0-iPhoneOS-arm64/include` is created by the build_openssl.sh script by default_
 
 4. Copy created XCFramework to project. Path to XCFramework is written by build script:
 
